@@ -1,0 +1,108 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #1abc9c 0%, #16a085 100%, #2ecc71 200%);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    background-attachment: fixed;
+    background-size: 400% 400%;
+    animation: gradientShift 15s ease infinite;
+    position: relative;
+    overflow-x: hidden;
+}
+
+.login-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 2px;
+    background: linear-gradient(90deg, #1abc9c, #16a085, #2ecc71, #1abc9c);
+    background-size: 200% 100%;
+    animation: shimmer 3s linear infinite;
+}
+
+.login-header h2 {
+    background: linear-gradient(135deg, #1abc9c, #16a085);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.logo i {
+    font-size: 2.8rem;
+    background: linear-gradient(135deg, #1abc9c, #16a085);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.input-container input:focus {
+    outline: none;
+    border-color: #1abc9c;
+    background-color: white;
+    box-shadow: 0 0 25px rgba(26, 188, 156, 0.3), inset 0 1px 0 rgba(255, 255, 255, 0.8);
+    transform: translateY(-2px);
+}
+
+.input-container input:focus + .input-icon {
+    color: #1abc9c;
+}
+
+.password-toggle:hover {
+    color: #1abc9c;
+}
+
+.remember-me input[type="checkbox"] {
+    accent-color: #1abc9c;
+}
+
+.forgot-password {
+    color: #1abc9c;
+}
+
+.forgot-password:hover {
+    color: #16a085;
+    text-decoration: underline;
+}
+
+.login-btn {
+    width: 100%;
+    padding: 18px;
+    background: linear-gradient(135deg, #1abc9c 0%, #16a085 50%, #2ecc71 100%);
+    background-size: 200% 100%;
+    color: white;
+    border: none;
+    border-radius: 15px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    margin-bottom: 25px;
+    position: relative;
+    overflow: hidden;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+}
+
+.login-btn:hover {
+    transform: translateY(-4px) scale(1.02);
+    box-shadow: 0 15px 40px rgba(26, 188, 156, 0.4);
+    background-position: 100% 0;
+}
+
+.social-btn:hover {
+    transform: translateY(-2px);
+    border-color: #1abc9c;
+    background: #f0fcf8;
+}
+
+.signup-link a {
+    color: #1abc9c;
+}
+
+.signup-link a:hover {
+    color: #16a085;
+    text-decoration: underline;
+}

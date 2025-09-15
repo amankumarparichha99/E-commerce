@@ -1,0 +1,179 @@
+:root {
+    --primary-color: #0ff0b3;   /* Neon aqua */
+    --secondary-color: #36f1cd; /* Light neon teal */
+    --success-color: #4ade80;   /* Soft green */
+    --warning-color: #facc15;   /* Neon yellow */
+    --danger-color: #f43f5e;    /* Bright red/pink */
+    --dark-color: #f8fafc;      /* Light text on dark bg */
+    --light-bg: #0f172a;        /* Dark background */
+    --card-shadow: 0 4px 20px rgba(0, 255, 180, 0.15), 0 2px 8px rgba(0, 255, 200, 0.1);
+    --card-hover-shadow: 0 8px 40px rgba(0, 255, 200, 0.2), 0 4px 20px rgba(0, 255, 180, 0.15);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: radial-gradient(circle at top left, #0f172a 0%, #111827 50%, #1e293b 100%);
+    min-height: 100vh;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    line-height: 1.7;
+    color: var(--dark-color);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+/* Navbar */
+.custom-navbar {
+    background: rgba(15, 23, 42, 0.9) !important;
+    backdrop-filter: blur(25px);
+    border-bottom: 1px solid rgba(0, 255, 200, 0.15);
+    box-shadow: 0 4px 30px rgba(0, 255, 200, 0.08);
+    transition: all 0.4s ease;
+}
+
+.navbar-brand {
+    font-weight: 700;
+    font-size: 1.6rem;
+    background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.nav-btn {
+    border-radius: 25px;
+    padding: 0.7rem 1.5rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+    letter-spacing: 1px;
+    transition: all 0.3s ease;
+}
+
+/* Cart button */
+.nav-btn-cart {
+    background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+    color: #0f172a;
+    box-shadow: 0 0 20px rgba(0, 255, 200, 0.3);
+}
+.nav-btn-cart:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 30px rgba(0, 255, 200, 0.4);
+}
+
+/* Logout button */
+.nav-btn-logout {
+    background: linear-gradient(135deg, var(--danger-color), #ff6b6b);
+    color: white;
+    box-shadow: 0 0 20px rgba(244, 63, 94, 0.3);
+}
+.nav-btn-logout:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 30px rgba(244, 63, 94, 0.4);
+}
+
+/* Hero Section */
+.hero-section {
+    background: linear-gradient(135deg, rgba(15,23,42,0.8), rgba(17,24,39,0.9));
+    border-radius: 20px;
+    padding: 3rem 1rem;
+    margin: 1rem;
+    text-align: center;
+    box-shadow: 0 0 40px rgba(0, 255, 200, 0.1);
+}
+
+.hero-title {
+    font-size: 2.8rem;
+    font-weight: 800;
+    color: var(--primary-color);
+    margin-bottom: 1rem;
+}
+.hero-subtitle {
+    font-size: 1.2rem;
+    color: #94a3b8;
+}
+
+/* Category Cards */
+.category-card {
+    background: #1e293b;
+    border-radius: 20px;
+    padding: 2rem;
+    text-align: center;
+    color: white;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    box-shadow: var(--card-shadow);
+}
+.category-card:hover {
+    transform: translateY(-10px) scale(1.02);
+    box-shadow: var(--card-hover-shadow);
+}
+
+.category-icon {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+    background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* Product Cards */
+.product-card {
+    background: #1e293b;
+    border-radius: 20px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    box-shadow: var(--card-shadow);
+    transition: all 0.3s ease;
+}
+.product-card:hover {
+    transform: translateY(-8px);
+    box-shadow: var(--card-hover-shadow);
+}
+.product-title {
+    color: var(--primary-color);
+}
+.product-price {
+    color: var(--success-color);
+    font-weight: 700;
+}
+
+/* Buttons */
+.add-to-cart-btn {
+    background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+    color: #0f172a;
+    font-weight: 700;
+    border-radius: 25px;
+    padding: 0.8rem 1.5rem;
+    transition: all 0.3s ease;
+}
+.add-to-cart-btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 25px rgba(0, 255, 200, 0.4);
+}
+
+/* Back Button */
+.back-btn {
+    background: transparent;
+    border: 2px solid var(--primary-color);
+    color: var(--primary-color);
+    border-radius: 25px;
+    padding: 0.6rem 1.2rem;
+    transition: all 0.3s ease;
+}
+.back-btn:hover {
+    background: var(--primary-color);
+    color: #0f172a;
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+.fade-in {
+    animation: fadeIn 0.6s ease-in;
+}
